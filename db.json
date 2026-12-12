@@ -1,0 +1,99 @@
+{
+  "kategorie": [
+    {
+      "id": 1,
+      "nazwa": "Praca",
+      "kolor": "#e74c3c"
+    },
+    {
+      "id": 2,
+      "nazwa": "Studia",
+      "kolor": "#3498db"
+    },
+    {
+      "id": 3,
+      "nazwa": "Dom",
+      "kolor": "#27ae60"
+    }
+  ],
+  "zadania": [
+    {
+      "id": 1,
+      "tytul": "Spotkanie z zespołem",
+      "opis": "Omówić plan na przyszły miesiąc.",
+      "termin": "2026-12-11",
+      "priorytet": 2,
+      "wykonane": true,
+      "kategoria": {
+        "id": 1,
+        "nazwa": "Praca",
+        "kolor": "#e74c3c"
+      }
+    },
+    {
+      "id": 2,
+      "tytul": "Oddać sprawozdanie z laboratorium",
+      "opis": "Dopisać wnioski i wysłać prowadzącemu.",
+      "termin": "2026-12-14",
+      "priorytet": 3,
+      "wykonane": false,
+      "kategoria": {
+        "id": 2,
+        "nazwa": "Studia",
+        "kolor": "#3498db"
+      }
+    },
+    {
+      "id": 3,
+      "tytul": "Przygotować się do kolokwium",
+      "opis": "Przerobić zadania z ostatnich trzech zajęć.",
+      "termin": "2026-12-17",
+      "priorytet": 3,
+      "wykonane": false,
+      "kategoria": {
+        "id": 2,
+        "nazwa": "Studia",
+        "kolor": "#3498db"
+      }
+    },
+    {
+      "id": 4,
+      "tytul": "Zakupy na święta",
+      "opis": "Prezenty, choinka, produkty na Wigilię.",
+      "termin": "2026-12-19",
+      "priorytet": 2,
+      "wykonane": false,
+      "kategoria": {
+        "id": 3,
+        "nazwa": "Dom",
+        "kolor": "#27ae60"
+      }
+    },
+    {
+      "id": 5,
+      "tytul": "Posprzątać mieszkanie",
+      "opis": "Odkurzyć, umyć okna, wynieść śmieci.",
+      "termin": "2026-12-20",
+      "priorytet": 1,
+      "wykonane": false,
+      "kategoria": {
+        "id": 3,
+        "nazwa": "Dom",
+        "kolor": "#27ae60"
+      }
+    },
+    {
+      "id": 7,
+      "tytul": "Odebrać legitymację z dziekanatu",
+      "opis": "Dziekanat czynny do 14:00.",
+      "termin": "2027-01-08",
+      "priorytet": 1,
+      "wykonane": false,
+      "kategoria": {
+        "id": 2,
+        "nazwa": "Studia",
+        "kolor": "#3498db"
+      }
+    }
+  ]
+}

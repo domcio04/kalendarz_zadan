@@ -1,0 +1,11 @@
+<h2>Lista zadań</h2>
+
+<app-filtry-zadan />
+
+<ul>
+  @for (zadanie of zadania(); track zadanie.id) {
+    <li>{{ zadanie.tytul }} – {{ zadanie.termin | date: 'dd.MM.yyyy' }} ({{ zadanie.kategoria.nazwa }})</li>
+  }
+</ul>
+
+<app-zadanie-element />

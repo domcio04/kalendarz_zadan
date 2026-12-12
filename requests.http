@@ -1,0 +1,55 @@
+@baseUrl = http://localhost:3000
+
+### 1. Lista kategorii
+GET {{baseUrl}}/kategorie
+
+### 2. Lista zadań
+GET {{baseUrl}}/zadania
+
+### 3. Jedno zadanie
+GET {{baseUrl}}/zadania/1
+
+### 4. Nieistniejące zadanie → 404
+GET {{baseUrl}}/zadania/9999
+
+### 5. Tylko niewykonane zadania
+GET {{baseUrl}}/zadania?wykonane=false
+
+### 6. Zadania sortowane po terminie
+GET {{baseUrl}}/zadania?_sort=termin&_order=asc
+
+### 7. Dodanie zadania → 201
+# @name dodaneZadanie
+POST {{baseUrl}}/zadania
+Content-Type: application/json
+
+{
+  "tytul": "Zrobić zakupy",
+  "opis": "Mleko, chleb, jajka.",
+  "termin": "2026-12-20",
+  "priorytet": 1,
+  "wykonane": false,
+  "kategoria": { "id": 3, "nazwa": "Dom", "kolor": "#27ae60" }
+}
+
+### 8. Edycja dodanego zadania
+PUT {{baseUrl}}/zadania/{{dodaneZadanie.response.body.id}}
+Content-Type: application/json
+
+{
+  "tytul": "Zrobić zakupy",
+  "opis": "Mleko, chleb, jajka, masło.",
+  "termin": "2026-12-21",
+  "priorytet": 2,
+  "wykonane": true,
+  "kategoria": { "id": 3, "nazwa": "Dom", "kolor": "#27ae60" }
+}
+
+### 9. Sprawdzenie po edycji
+GET {{baseUrl}}/zadania/{{dodaneZadanie.response.body.id}}
+
+### 10. Usunięcie dodanego zadania
+DELETE {{baseUrl}}/zadania/{{dodaneZadanie.response.body.id}}
+
+### 11. Sprawdzenie po usunięciu → 404
+GET {{baseUrl}}/zadania/{{dodaneZadanie.response.body.id}}

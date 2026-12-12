@@ -1,0 +1,32 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #2c3e50;
+  color: white;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+nav a {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a.aktywny {
+  background: white;
+  color: #2c3e50;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
